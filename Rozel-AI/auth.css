@@ -140,7 +140,7 @@ body.rozel-entry-lock { overflow: hidden !important; }
 }
 .rozel-entry-choice {
   display: block;
-  width: 100%;
+  width: 90%;
   min-height: 0;
   margin: 0 0 14px;
   padding: 17px 22px 16px;
