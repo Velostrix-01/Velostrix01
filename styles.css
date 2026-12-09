@@ -37,3 +37,9 @@
 .form-status.success{color:#b9e3c1;background:rgba(43,132,70,.1)}.form-status.error{color:#f0b5ad;background:rgba(160,49,49,.1)}
 .legal-copy{max-width:850px}.legal-copy h2{font:600 clamp(19px,2vw,25px)/1.25 'Space Grotesk',sans-serif;margin:34px 0 10px}.legal-copy p{font-size:14px;line-height:1.9;color:var(--muted,#a7a7a7);margin:0 0 14px}.legal-copy a,.contact-method a{color:inherit;text-decoration:underline;text-decoration-color:rgba(198,164,104,.6);text-underline-offset:4px}.social-row{display:flex;flex-direction:column;gap:10px;margin-top:18px}.social-row a{font-size:12px;color:var(--muted,#a7a7a7)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.preloader{display:none!important}.reveal{opacity:1!important;transform:none!important}}
+.visual-core img {
+    width: 58%;
+    height: 58%;
+    object-fit: contain;
+    display: block;
+}
